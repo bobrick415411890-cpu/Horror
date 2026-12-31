@@ -3,7 +3,7 @@
 // Сборка MinGW: x86_64-w64-mingw32-g++ -O2 -static -mwindows HorrorWindows.cpp -o HorrorWindows.exe -lwinmm -lgdi32 -lgdiplus -lshell32 -lwinhttp -ladvapi32
 // Назначение: автозапуск + полноэкранный хоррор + скримеры из интернета + таймер 2:00 + выключение + блокировка explorer.exe
 
-#define WIN32_LEAN_AND_MEAN
+
 #include <windows.h>
 #include <gdiplus.h>
 #include <winhttp.h>

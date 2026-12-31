@@ -5,6 +5,7 @@
 
 
 #include <windows.h>
+#include <objbase.h>
 #include <gdiplus.h>
 #include <winhttp.h>
 #include <mmsystem.h>

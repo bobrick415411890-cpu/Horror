@@ -10,6 +10,7 @@
 #include <winhttp.h>
 #include <mmsystem.h>
 #include <shlobj.h>
+#include <tlhelp32.h>
 #include <string>
 #include <vector>
 #include <random>
